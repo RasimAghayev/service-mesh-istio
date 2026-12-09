@@ -1,0 +1,50 @@
+# CODEOWNERS
+
+# Global owners
+* @RasimAghayev
+
+# Control Plane
+control-plane/ @RasimAghayev
+
+# Gateways
+gateways/ @RasimAghayev
+
+# Traffic Management
+traffic/ @RasimAghayev
+
+# Security
+security/ @RasimAghayev
+
+# Observability
+observability/ @RasimAghayev
+
+# Ambient Mode
+ambient/ @RasimAghayev
+
+# Multi-cluster
+multicluster/ @RasimAghayev
+
+# Wasm
+wasm/ @RasimAghayev
+
+# Kubernetes
+kubernetes/ @RasimAghayev
+
+# Helm
+helm/ @RasimAghayev
+
+# Tests
+tests/ @RasimAghayev
+
+# Documentation
+README.md @RasimAghayev
+CHANGELOG.md @RasimAghayev
+CONTRIBUTING.md @RasimAghayev
+docs/ @RasimAghayev
+
+# CI/CD
+.github/workflows/ @RasimAghayev
+.gitlab-ci.yml @RasimAghayev
+
+# Security
+SECURITY.md @RasimAghayev
