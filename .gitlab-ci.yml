@@ -3,6 +3,6 @@ stages:
 
 validate:
   stage: validate
-  image: alpine:3.20
+  image: alpine:3.25.1
   script:
     - echo CI_VALIDATION_OK
